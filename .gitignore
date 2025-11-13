@@ -1,0 +1,32 @@
+# Node / React
+node_modules/
+build/
+
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+.env
+.venv/
+*.log
+
+# System / IDE
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# Qodo specific
+.qodo/
+
+# Others
+*.egg-info/
